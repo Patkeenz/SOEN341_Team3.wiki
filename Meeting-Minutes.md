@@ -17,7 +17,9 @@ Each member is assigned a task for Sprint1
 * Emanuelle & Melisa writing and reviewing the meeting minutes
 * Melisa, Shivam & Tahmid are creating high-level user stories for the 3 core features
 * Ensure these tasks are complete by Thursday afternoon
+
 **Actions for this week:**
+
 * Complete requirements for sprint 1
 * Create issues & assign them to team members
 * Have at least one pull request and review
