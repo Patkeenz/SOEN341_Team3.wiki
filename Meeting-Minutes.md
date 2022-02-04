@@ -1,1 +1,1 @@
-Meeting Minutes for Team 3 SOEN341
+Meeting Minutes for Team 3 SOEN341 this page will contain all meeting notes for Team 3 including scrum meetings, sprint meetings and important discussions with the TA 
