@@ -22,13 +22,13 @@ Meeting Minutes for Team 3 SOEN341 this page will contain all meeting notes for 
 
 **Actions for this week:**
 * User login/ register: admin/ normal user (2 pts)
- * Patrick, Tahmid
+    Patrick, Tahmid
 * Add products (admin) (4 pts)
- * Chris, Shiv, Patrick, Tahmid, Melisa
+    Chris, Shiv, Patrick, Tahmid, Melisa
 * Look through the products, should be able to browse by category (4 pts)
- * Emanuelle, George, Patrick, Tahmid, Melisa
+    Emanuelle, George, Patrick, Tahmid, Melisa
 * Check a products details (2 pts)
- * Zain, Patrick, Tahmid
+    Zain, Patrick, Tahmid
 
 
 # **SOEN341 Meeting Minutes 1 – Team 3**
@@ -54,3 +54,4 @@ Each member is assigned a task for Sprint1
 * Create issues & assign them to team members
 * Have at least one pull request and review
 * Assign pull request to team members
+***
