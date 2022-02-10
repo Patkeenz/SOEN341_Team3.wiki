@@ -1,5 +1,35 @@
 Meeting Minutes for Team 3 SOEN341 this page will contain all meeting notes for Team 3 including scrum meetings, sprint meetings and important discussions with the TA 
 
+# Meeting Minutes 2 - Team 3**
+
+**Meeting Date:** February 4th, 2022
+
+**Attendance:** Christos, George, Melisa, Patrick, Shivam, Zain, Emanuelle, Tahmid
+
+**Review of actions:** Discuss improvements that need to be made for Sprint 2, such a ensure we have meaningful commit descriptions for future, make plan for next Sprint ( example make issues for upcoming sprint to better prepare).
+
+**Discussion: **
+
+* Patrick working on database, initializing the application in React Node, setting up Firebase and adding it to the repository. The entire team downloaded and setup React Node and was invited to the Firebase.
+ 
+* Everyone downloaded react and installed it in my-app. Instead of play button write npm start. Do research to get started using firebase.
+
+* Discuss Epic 1 Browsing Items, the User story is created, need to break down the tasks, create issues, assign task points and make sure to tag issue numbers when committing to the repository.
+
+* Having a page where you need to add products and look through products by category will be the hardest and require more story points relative to the other tasks. 
+
+* Assigned relative points to each task
+
+**Actions for this week:**
+* User login/ register: admin/ normal user (2 pts)
+* * Patrick, Tahmid
+* Add products (admin) (4 pts)
+* * Chris, Shiv, Patrick, Tahmid, Melisa
+* Look through the products, should be able to browse by category (4 pts)
+* * Emanuelle, George, Patrick, Tahmid, Melisa
+* Check a products details (2 pts)
+* * Zain, Patrick, Tahmid
+
 
 # **SOEN341 Meeting Minutes 1 – Team 3**
 
