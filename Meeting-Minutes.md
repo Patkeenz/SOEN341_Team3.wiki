@@ -1,6 +1,6 @@
 Meeting Minutes for Team 3 SOEN341 this page will contain all meeting notes for Team 3 including scrum meetings, sprint meetings and important discussions with the TA 
 
-# Meeting Minutes 2 - Team 3**
+# Meeting Minutes 2 - Team 3
 
 **Meeting Date:** February 4th, 2022
 
@@ -8,7 +8,7 @@ Meeting Minutes for Team 3 SOEN341 this page will contain all meeting notes for 
 
 **Review of actions:** Discuss improvements that need to be made for Sprint 2, such a ensure we have meaningful commit descriptions for future, make plan for next Sprint ( example make issues for upcoming sprint to better prepare).
 
-**Discussion: **
+**Discussion:**
 
 * Patrick working on database, initializing the application in React Node, setting up Firebase and adding it to the repository. The entire team downloaded and setup React Node and was invited to the Firebase.
  
@@ -22,13 +22,13 @@ Meeting Minutes for Team 3 SOEN341 this page will contain all meeting notes for 
 
 **Actions for this week:**
 * User login/ register: admin/ normal user (2 pts)
-* * Patrick, Tahmid
+ * Patrick, Tahmid
 * Add products (admin) (4 pts)
-* * Chris, Shiv, Patrick, Tahmid, Melisa
+ * Chris, Shiv, Patrick, Tahmid, Melisa
 * Look through the products, should be able to browse by category (4 pts)
-* * Emanuelle, George, Patrick, Tahmid, Melisa
+ * Emanuelle, George, Patrick, Tahmid, Melisa
 * Check a products details (2 pts)
-* * Zain, Patrick, Tahmid
+ * Zain, Patrick, Tahmid
 
 
 # **SOEN341 Meeting Minutes 1 – Team 3**
