@@ -6,7 +6,7 @@ Meeting Minutes for Team 3 SOEN341 this page will contain all meeting notes for 
 
 **Attendance:** Christos, George, Melisa, Patrick, Shivam, Zain, Emanuelle, Tahmid
 
-**Review of actions:** Discuss the breakdown of Epic 1, create user stories for each task. Create issues for tasks related to Epic 1.
+**Review of actions:** Discuss the breakdown of Epic 1, create user stories for each task and create more issues to facilitate the distribution of tasks, and assign members to issues.
 
 **Discussion:**
 
