@@ -1,5 +1,33 @@
 Meeting Minutes for Team 3 SOEN341 this page will contain all meeting notes for Team 3 including scrum meetings, sprint meetings and important discussions with the TA 
 
+# Meeting Minutes 3 - Team 3
+
+**Meeting Date:** February 10th, 2022
+
+**Attendance:** Christos, George, Melisa, Patrick, Shivam, Zain, Emanuelle, Tahmid
+
+**Review of actions:** Discuss the breakdown of Epic 1, create user stories for each task. Create issues for tasks related to Epic 1.
+
+**Discussion:**
+
+* Patrick and Tahmid worked throughout the week worked on setting up the website and creating a login.
+ 
+* Everyone discussed the tasks needed to complete and members were assigned to issues.
+
+* Large tasks were broken down into smaller tasks and more user stories were created to help breakdown and distribute tasks.
+
+* Discussed ideas on how to set up Admin login start off as only one admin may be, can create a business button or something to indicate if admin set to different page to specify, sign up as admit have 5 digit code
+
+* Discussed the importance of communication when working on tasks and to create more issues to assign to members when necessary
+
+**Actions for this week:**
+* Each team member is researching and working on there tasks.
+* Set up meetings to pair program as well as work together to complete tasks.
+* Communicate with each other and tag issues to code commits.
+* Ensure useful commit descriptions.
+* Create more labels if necessary to organize issues.
+
+
 # Meeting Minutes 2 - Team 3
 
 **Meeting Date:** February 4th, 2022
