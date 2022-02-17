@@ -1,4 +1,61 @@
-Meeting Minutes for Team 3 SOEN341 this page will contain all meeting notes for Team 3 including scrum meetings, sprint meetings and important discussions with the TA 
+Meeting Minutes for Team 3 SOEN341 this page will contain all meeting notes for Team 3 including scrum meetings, sprint meetings, and important discussions with the TA 
+
+# Meeting Notes 6 - Team 3
+**Meeting Date:** February 15th, 2022
+
+Patrick & Tahmid: Updated add product so that the image links can now be found for each product document
+the homepage now uses the product fetching function to show all products and added a category selector if you want to search by category.
+
+**To do's**
+1. Fix CSS on home page, the dropdown and search button arent nice looking, and see why the grid sometimes doesn't fit the items and is off-centered (should be 100% CSS)
+2. Add restrictions to signup/add product, add validation functions to make sure all text boxes are filled out, make a textbox for adding product description and ||| add the signup as admin option.
+3. Create a template for what we want an individual product's page to look like, this should include the image, name, price, and description of the product. 
+4. Make toolbar interactive (know if you are an admin/user/not logged in)
+5. Be able to view product details.
+
+**Team Discussion**
+* Need to work on communication and clearly define what tasks we're working on.
+* Learn from each other, ask each other questions to become better programmers, and understand the software processes such as helping each other get familiar with GitHub using issues, pull requests, and meaningful commit messages.
+* Ensure team members are reviewing pull requests.
+
+# Meeting Notes 6 - Team 3
+**Meeting Date:** February 14th, 2022
+
+Most team members still working on assigned programming tasks.
+
+* Members worked together to organize the repository-creating milestones for Sprint 2 and Sprint 3
+* Discussed the story points for each user story, discussed and assigned risk and priority to each user story as well for Sprint 2
+* Created user stories for Sprint 3.
+
+
+# Meeting Notes 5 - Team 3
+
+**Meeting Date:** February 13th, 2022
+
+Discussed what needs to be done and what members are working on:
+* Patrick and Tahmid: Added a logo, switched all images into a more accessible folder, ensured all images are 300x300 and fixed bugs.
+* George and Emanuelle: Researched how to categorize the images.
+* Patrick: Trying to figure out how to display the images on the website from the firebase database.
+* Emanuelle: Worked on setting up the CI, Github Action for Node.js, had a bug the test was failing for Node.js Version 16x which is the version everyone is using. Had to do multiple commits to the branch to try to find and test the issue. The bug was solved and the CI was set up successfully.
+* Melisa: Working on a style sheet for the add product page
+* Shivam: Working on a template for the products
+* Chris: Working on the Navbar
+* Zain: Working on adding products
+
+* The team needs to prioritize uploading images to the website and categorizing them.
+
+* Challenges: The task of uploading images from the database to the website is harder than expected.
+
+
+# Meeting Notes 4 - Team 3
+
+**Meeting Date:** February 11th, 2022
+
+**Review of Action**: Tahmid, Zain, Chris, and Patrick, started to initialize the database, adding routes and adding product images Thursday night.
+
+* Tasks to prioritize: Creating a home page, an add product page, a login for users and a login for admins. Started by creating buttons and will modify the UI once the functionality is good. 
+
+* Pair Programming members sharing their screens while programming and getting real time feedback from team members.
 
 # Meeting Minutes 3 - Team 3
 
