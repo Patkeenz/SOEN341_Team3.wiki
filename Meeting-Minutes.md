@@ -39,7 +39,7 @@ Discussed what needs to be done and what members are working on:
 * Emanuelle: Worked on setting up the CI, Github Action for Node.js, had a bug the test was failing for Node.js Version 16x which is the version everyone is using. Had to do multiple commits to the branch to try to find and test the issue. The bug was solved and the CI was set up successfully.
 * Melisa: Working on a style sheet for the add product page
 * Shivam: Working on a template for the products
-* Chris: Working on the Navbar
+* Chris & Tahmid: Working on the Navbar
 * Zain: Working on adding products
 
 * The team needs to prioritize uploading images to the website and categorizing them.
