@@ -1,5 +1,36 @@
 Meeting Minutes for Team 3 SOEN341 this page will contain all meeting notes for Team 3 including scrum meetings, sprint meetings, and important discussions with the TA 
 
+# Meeting Minutes 7 - Team 3
+
+**Meeting Date:** February 20th, 2022
+
+**Attendance:** Christos, George, Melisa, Patrick, Shivam, Zain, Emanuelle, Tahmid
+
+**Review of actions:** Discuss what has been completed in Sprint 2 and start discussing how to prepare for Sprint 3.
+
+**Discussion:**
+
+* All 3 core features need to be done for Sprint 3
+
+* Went over the requirements for Sprint 3
+
+* Discussed the story points for each user story and created user stories as a team.
+
+* Broke down the user stories into smaller tasks and assigned different team members tasks based on everyone's abilities from Sprint 2.
+
+* Make sure to create issues for different bugs as well, this needs to be documented and if you need help with a bug Tahmid can help.
+
+**Actions for this week:**
+
+* There is a lot of work to do this sprint so it's important for everyone to get started early on their tasks
+
+* Make sure to create issues, reference issues with each commit, create bugs if needed and assign team members to review the pull request
+
+* We also need to figure out why the CI tests are starting to fail since Friday, Feb 20th.
+
+* Next meeting need to start working on architecture for the project.
+
+
 # Meeting Notes 6 - Team 3
 **Meeting Date:** February 15th, 2022
 
