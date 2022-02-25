@@ -20,11 +20,14 @@ Meeting Minutes for Team 3 SOEN341 this page will contain all meeting notes for 
 
 * Make sure to create issues for different bugs as well, this needs to be documented and if you need help with a bug Tahmid can help.
 
+* Had a brainstorm session to choose the additional core feature we want to add to our website. Need to finalize this next meeting.
+
+
 **Actions for this week:**
 
 * There is a lot of work to do this sprint so it's important for everyone to get started early on their tasks
 
-* Make sure to create issues, reference issues with each commit, create bugs if needed and assign team members to review the pull request
+* Make sure to create issues, reference issues with each commit, create bugs if needed and assign team members to review the pull request.
 
 * We also need to figure out why the CI tests are starting to fail since Friday, Feb 20th.
 
