@@ -1,4 +1,7 @@
 # System Architecture:
+
+## Description:
+
 The program’s system architectural pattern is Model-View-ViewModel (MVVM). This architectural pattern is based on the Model-View-Control (MVC) pattern used for Web applications. This system architecture serves the separation of the user interface (UI) from the business logic and the database. Figure 1 shows a simple representation of the MVVM pattern.
 
 _Figure 1 - MVVM Pattern_
@@ -12,7 +15,17 @@ As shown in Figure 1, the MVVM architectural pattern is composed of three compon
 
 
 ***
+## Architecture diagram:
 
 Figure 2 shows the architecture diagram for the shopping website:
 
 ![image](https://user-images.githubusercontent.com/71846917/157996079-84922b6f-adf4-4fe8-b11d-cefb4c388f75.png)
+
+
+***
+## Resources:
+
+1- “MVVM - Learning JavaScript Design Patterns [Book].” https://www.oreilly.com/library/view/learning-javascript-design/9781449334840/ch10s06.html (accessed Mar. 11, 2022).
+
+2- “CodingWithMitch.com.” https://codingwithmitch.com/blog/getting-started-with-mvvm-android/ (accessed Mar. 11, 2022).
+
