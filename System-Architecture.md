@@ -19,7 +19,8 @@ As shown in Figure 1, the MVVM architectural pattern is composed of three compon
 
 Figure 2 shows the architecture diagram for the shopping website:
 
-![image](https://user-images.githubusercontent.com/71846917/157996079-84922b6f-adf4-4fe8-b11d-cefb4c388f75.png)
+![image](https://user-images.githubusercontent.com/71846917/158911783-dd906f19-a46d-45f0-86ba-7f959520eba2.png)
+
 
 
 ***
