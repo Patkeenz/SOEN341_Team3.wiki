@@ -2,7 +2,9 @@ Meeting Minutes for Team 3 SOEN341 this page will contain all meeting notes for 
 
 # Meeting Notes 11 - Team 3
 **Meeting Date:** March 16th, 2022
-
+* Discuss progress with the shipment page
+* Discuss what is left to complete for the Sprint 3
+* Discuss how the user page that needs to be filled out will connect with the database
 
 # Meeting Notes 10 - Team 3
 **Meeting Date:** March 14th, 2022
