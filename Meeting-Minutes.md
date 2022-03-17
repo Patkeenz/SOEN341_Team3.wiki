@@ -3,10 +3,6 @@ Meeting Minutes for Team 3 SOEN341 this page will contain all meeting notes for 
 # Meeting Notes 11 - Team 3
 **Meeting Date:** March 16th, 2022
 
-* Work on creating the Style Sheet for the shipping and payment page
-* Discussed what needed to be completed by Friday
-* Reviewed the System Architecture
-* Discussed the acceptance tests that were added for closed cases to ensure they made sense.
 
 # Meeting Notes 10 - Team 3
 **Meeting Date:** March 14th, 2022
