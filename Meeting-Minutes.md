@@ -5,8 +5,6 @@ Meeting Minutes for Team 3 SOEN341 this page will contain all meeting notes for 
 * Did a test run of the demo for Sprint 3
 * The database has now been connected to the orders 
 * Preparing the page for the user to be able to see their orders
-* Looked at the architecture as a team make sure it aligns with the code
-
 
 * Discuss how the user page that needs to be filled out will connect with the database
 
