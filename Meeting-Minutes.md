@@ -1,12 +1,31 @@
 Meeting Minutes for Team 3 SOEN341 this page will contain all meeting notes for Team 3 including scrum meetings, sprint meetings, and important discussions with the TA 
 
-# Meeting Notes 9 - Team 3
+# Meeting Notes 11 - Team 3
+**Meeting Date:** March 16th, 2022
+
+* Work on creating the Style Sheet for the shipping and payment page
+* Discussed what needed to be completed by Friday
+* Reviewed the System Architecture
+* Discussed the acceptance tests that were added for closed cases to ensure they made sense.
+
+# Meeting Notes 10 - Team 3
 **Meeting Date:** March 14th, 2022
 
 * Work on creating the Style Sheet for the shipping and payment page
 * Discussed what needed to be completed by Friday
 * Reviewed the System Architecture
 * Discussed the acceptance tests that were added for closed cases to ensure they made sense.
+
+# Meeting Notes 9 - Team 3
+**Meeting Date:** March 11th, 2022
+Meeting with TA
+
+* Decided on the addition Feature Tracking Order
+* Requirements given by the TA:
+-	When the user places the order the admin can see the user bought the product
+-	The Admin should update shipping status 
+-	User will see the status that the admin entered
+
 
 # Meeting Notes 8 - Team 3
 **Meeting Date:** March 10th, 2022
@@ -16,6 +35,7 @@ Meeting Minutes for Team 3 SOEN341 this page will contain all meeting notes for 
 * Discussed bugs that were fixed since Sprint 2
 * Started to set up the payment page for users
 * Discussed progress since last meeting, which included bugs being fixed, improving the cart page, product page and the total amount page.
+* Discussed options for the addition Feature
 
 
 # Meeting Minutes 7 - Team 3
