@@ -1,5 +1,15 @@
 Meeting Minutes for Team 3 SOEN341 this page will contain all meeting notes for Team 3 including scrum meetings, sprint meetings, and important discussions with the TA 
 
+# Meeting Notes 8 - Team 3
+**Meeting Date:** March 10th, 2022
+
+* George is working on the system architecture for the project
+* Most team members still working on an assigned programming task
+* Discussed bugs that were fixed since Sprint 2
+* Started to set up the payment page for users
+* Discussed progress since last meeting, which included bugs being fixed, improving the cart page, product page and the total amount page.
+
+
 # Meeting Minutes 7 - Team 3
 
 **Meeting Date:** February 20th, 2022
