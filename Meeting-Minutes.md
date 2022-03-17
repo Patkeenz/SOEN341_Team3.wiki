@@ -1,5 +1,13 @@
 Meeting Minutes for Team 3 SOEN341 this page will contain all meeting notes for Team 3 including scrum meetings, sprint meetings, and important discussions with the TA 
 
+# Meeting Notes 9 - Team 3
+**Meeting Date:** March 14th, 2022
+
+* Work on creating the Style Sheet for the shipping and payment page
+* Discussed what needed to be completed by Friday
+* Reviewed the System Architecture
+* Discussed the acceptance tests that were added for closed cases to ensure they made sense.
+
 # Meeting Notes 8 - Team 3
 **Meeting Date:** March 10th, 2022
 
