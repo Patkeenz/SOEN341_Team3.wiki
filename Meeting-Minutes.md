@@ -1,4 +1,10 @@
-Meeting Minutes for Team 3 SOEN341 this page will contain all meeting notes for Team 3 including scrum meetings, sprint meetings, and important discussions with the TA 
+Meeting Minutes for Team 3 SOEN341 this page will contain all meeting notes for Team 3 including scrum meetings, sprint meetings, and important discussions with the TA
+
+# Meeting Notes 13 - Team 3
+
+**Meeting Date:** March 24th, 2022
+
+Long meeting, notes will be organized uploaded soon.
 
 # Meeting Notes 12 - Team 3
 **Meeting Date:** March 17th, 2022
