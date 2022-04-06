@@ -4,7 +4,24 @@ Meeting Minutes for Team 3 SOEN341 this page will contain all meeting notes for 
 
 **Meeting Date:** March 24th, 2022
 
-Long meeting, notes will be organized uploaded soon.
+* The team discussed the tasks for the remainder of the semester.
+* Divided Tasks for Sprint 4, assigned priority, risk and story points to each user story as a team
+* Divided tasks for the final report
+- Connect and push the cancel order function ( Melisa or Patrick ) 
+
+For the additional feature based on the github :
+- Issue #48 : Admin is notified when a user purchases their item for sale ( Chris & Tahmid )
+- Issue #49 : The admin can update the shipping status ( Melisa & Patrick)
+- Issue #50 : The user can see the shipping order update ( Patrick & Zain )
+- Need to create 10 test case units ( George & Emanuelle & Shivam )
+               - Tahmid I feel like you understood when the TA was explaining so we might need your help with test units too if that's okay!
+- Presentation ( All Team members will discuss and contribute)
+- We need to mention our coding style and naming convention that we followed this needs to be added to the README.md ( Patrick, Tahmid and Emanuelle__
+- Create Acceptance Tests for the additional feature ( Melisa & Emanuelle ) we can do this like last sprint!
+- If you finished your task please help write test units)
+
+Reminder: After the presentation, the final report and the individual report are due April 17th! 
+
 
 # Meeting Notes 12 - Team 3
 **Meeting Date:** March 17th, 2022
