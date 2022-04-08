@@ -1,5 +1,17 @@
 Meeting Minutes for Team 3 SOEN341 this page will contain all meeting notes for Team 3 including scrum meetings, sprint meetings, and important discussions with the TA
 
+# Meeting Notes 16 - Team 3
+
+**Meeting Date:** April 7th, 2022
+
+- Added to the PowerPoint, discussed who wants to present, added the demo and added to the architecture
+- Still working on debugging the test cases
+- Discussing improvements with the team and trying to find simpler tests
+- Looking at tutorials and trying to see how to set them up properly
+- Additional feature is complete
+- Demo for Sprint 4 was done to ensure the additional feature functions properly
+
+
 # Meeting Notes 15 - Team 3
 
 **Meeting Date:** April 6th, 2022
@@ -8,6 +20,7 @@ Meeting Minutes for Team 3 SOEN341 this page will contain all meeting notes for 
 - Try to create test cases for user sign up, login and add product
 - Many challenges with creating test cases
 - Pair programming working together to troubleshoot the issues
+- Added coding style to the README.md
 
 
 # Meeting Notes 14 - Team 3
